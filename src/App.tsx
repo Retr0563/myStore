@@ -1,8 +1,12 @@
-import React from 'react'
-
+import { BrowserRouter as Router } from "react-router"
+import Sidebar from "./components/Sidebar"
 const App = () => {
   return (
-    <div>myStore</div>
+    <Router>
+      <div className="flex h-screen">
+        <Sidebar/>
+      </div>
+    </Router>
   )
 }
 
