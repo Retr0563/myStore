@@ -47,7 +47,8 @@ useEffect(()=>{
 
 {categories.map((category, index) =>(
     <label key={index} className="block mb-2 cursor-pointer" >
-       <input type="radio" name="category" value={category} className="mr-2" />
+       <input type="radio" name="category" value={category} className="mr-2" /> 
+       {category.toUpperCase()}
     </label>
         
 ))}
